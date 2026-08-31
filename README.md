@@ -1,2 +1,2 @@
 # web-110-m2
-Pricing M2 lab assignment 
+This repository contains the Module 2 lab assignment for WEB 110
